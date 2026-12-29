@@ -1,98 +1,76 @@
-<h1 align="center">Bealu Zenebe Kebede</h1>
+<h1 align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="art/name-still.webp" />
+  <img src="art/name.webp" width="760" alt="Bealu Zenebe Kebede" />
+</picture>
+</h1>
+
+<h3 align="center">I build the systems organizations actually depend on.</h3>
 
 <p align="center">
-Computer Science & Mathematics Student @ Gettysburg College  
-<br />
-Building systems • Full-stack engineering • AI • Math-driven • Quant
+Computer science and mathematics at Gettysburg College, class of 2027. I grew up in Ethiopia.<br />
+Looking for software engineering roles, and anything that joins maths and computer science.<br /><br />
+<a href="https://www.linkedin.com/in/bealuze"><b>LinkedIn</b></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/loft-night.webp" />
+  <img src="art/loft-day.webp" width="100%" alt="A 3D loft with bookshelves, a chalkboard, a chess table, a sofa and city windows. An anime version of Bealu sits at the desk." />
+</picture>
+
+<p align="center"><sub>My loft, rendered in Blender with Python. Switch GitHub between light and dark and the sun goes down.</sub></p>
+
+## Things I built and worked out
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/altREU-hub/altREU---Team-Bullets"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/air-night.webp" />
+  <img src="art/air-day.webp" width="100%" alt="A framed picture of Los Angeles air quality from 2016 to 2025, in green, yellow and red stripes" />
+</picture></a>
+<h3>Los Angeles air</h3>
+<p><sub>My summer 2026 internship · altREU, Portland State University</sub></p>
+<p>Predicts daily air quality from the weather. I owned the model and the data pipeline. Weather explained about 82% of the variation.</p>
+<p><a href="https://github.com/altREU-hub/altREU---Team-Bullets">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/bealuze/chess-ratings"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/chess-night.webp" />
+  <img src="art/chess-day.webp" width="100%" alt="A chess table seen from above, with papers and maths books around the board" />
+</picture></a>
+<h3>Rating new chess players</h3>
+<p><sub>Maths capstone, December 2026 · Python</sub></p>
+<p>Treats a tournament as a graph and rates every new player at once with least squares. I proved exactly when the ratings are unique.</p>
+<p><a href="https://github.com/bealuze/chess-ratings">Code, paper and slides</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ijohnkojo/the_professor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/professor-night.webp" />
+  <img src="art/professor-day.webp" width="100%" alt="A laptop showing an illustration of The Professor explaining code" />
+</picture></a>
+<h3>The Professor</h3>
+<p><sub>VS Code extension · TypeScript, Gemini API</sub></p>
+<p>Spends the free Gemini tokens students never use on explaining the code in front of them. Won First Hacks at YCP Hacks 2025.</p>
+<p><a href="https://github.com/ijohnkojo/the_professor">Code</a></p>
+</td>
+</tr>
+</table>
+
+## Tools
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/tools-dark.svg" />
+  <img src="art/tools-light.svg" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, React, Node.js, Express, Bootstrap, MongoDB, SQLite, scikit-learn, Git, GitHub, Vercel, WordPress" />
+</picture>
 </p>
 
 <p align="center">
-<i>Building things is cool. Understanding them is better.</i>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bealuze/bealuze/output/snake-night.svg" />
+  <img src="https://raw.githubusercontent.com/bealuze/bealuze/output/snake-day.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
+</picture>
 </p>
 
-
-<div align="center">
-
-## About Me
-
-I'm a Computer Science and Mathematics student at Gettysburg College with a strong interest in building real systems that actually get used.  
-I’ve worked on production web apps, AI-powered developer tools, and campus-scale platforms.
-
-</div>
-
-
-<div align="center">
-
-## 🧰 Tech Stack
-
-### 💻 Languages & Core
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-</p>
-
-
-### 🌐 Web & App
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
-</p>
-
-### 🗄️ Database & Backend
-
-<p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat" />
-</p>
-
-
-### 🤖 AI / Data
-
-<p>
-<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-</p>
-
-
-### 🛠️ Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" />
-</p>
-
-</div>
-
-
-
-## 🚀 Projects
-
-### **The Professor**
-**AI-powered academic mentor (VS Code Extension)**
-
-- Built with **TypeScript, Node.js, VS Code Extension API**
-- Integrated **Google Gemini API** for context-aware explanations
-- Designed a **Context Bundling System** that scans and uploads open project files so the model understands full codebases
-- Focused on explaining *why* code works, not just generating it
-
-🏆 **Hackathon Winner**
-
----
-
-### **Gburg Hub**
-**Full-stack P2P marketplace for a college community**
-
-- Built with **Node.js, Express, SQLite, HTML/CSS**
-- JWT authentication + bcrypt password hashing
-- RESTful API handling listings, users, and transactions
+<p align="center"><i>Building things is cool. Understanding them is better.</i></p>
