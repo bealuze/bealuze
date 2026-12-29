@@ -35,14 +35,14 @@ Looking for software engineering roles, and anything that joins maths and comput
 <p><a href="https://github.com/altREU-hub/altREU---Team-Bullets">Code</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/bealuze/chess-ratings"><picture>
+<a href="https://github.com/bealuze/Math-capstone"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/chess-night.webp" />
   <img src="art/chess-day.webp" width="100%" alt="A chess table seen from above, with papers and maths books around the board" />
 </picture></a>
 <h3>Rating new chess players</h3>
 <p><sub>Maths capstone, December 2026 · Python</sub></p>
 <p>Treats a tournament as a graph and rates every new player at once with least squares. I proved exactly when the ratings are unique.</p>
-<p><a href="https://github.com/bealuze/chess-ratings">Code, paper and slides</a></p>
+<p><a href="https://github.com/bealuze/Math-capstone">Code, paper and slides</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ijohnkojo/the_professor"><picture>
