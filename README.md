@@ -66,11 +66,4 @@ Looking for software engineering roles, and anything that joins maths and comput
 </picture>
 </p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bealuze/bealuze/output/snake-night.svg" />
-  <img src="https://raw.githubusercontent.com/bealuze/bealuze/output/snake-day.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
-</picture>
-</p>
-
 <p align="center"><i>Building things is cool. Understanding them is better.</i></p>
